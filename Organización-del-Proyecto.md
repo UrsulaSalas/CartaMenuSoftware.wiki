@@ -1,6 +1,6 @@
 **_Organización_**
 
-     -**Integrantes**
+     **Integrantes**
 
 	Ursula Viviana Salas Casaperalta
 
