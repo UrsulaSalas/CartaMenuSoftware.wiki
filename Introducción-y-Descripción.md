@@ -1,8 +1,8 @@
 Bienvenidos al proyecto CartaMenuSoftware!
 
-                                                           PROYECTO
+PROYECTO
 
-                                       “APLICACIÓN DE RESTAURANTE CARTA MENU TURISTICO”
+“APLICACIÓN DE RESTAURANTE CARTA MENU TURISTICO”
 
 **_Nombre del proyecto_**
 
